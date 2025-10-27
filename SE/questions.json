@@ -1,0 +1,71 @@
+{
+  "Signs": [
+    {
+      "id": "se_sign_stop",
+      "text": "Vad betyder denna skylt?",
+      "image": "temp.webp",
+      "choices": ["Stopp", "Väjningsplikt", "Förbud mot infart"],
+      "correct": 0
+    },
+    {
+      "id": "se_sign_yield",
+      "text": "Vad indikerar en väjningspliktsskylt?",
+      "image": "temp.webp",
+      "choices": ["Stanna helt", "Lämna företräde", "Öka hastigheten"],
+      "correct": 1
+    },
+    {
+      "id": "se_sign_speed_limit",
+      "text": "Vad anger en hastighetsbegränsningsskylt?",
+      "image": "temp.webp",
+      "choices": ["Minsta tillåtna hastighet", "Högsta tillåtna hastighet", "Rekommenderad hastighet"],
+      "correct": 1
+    }
+  ],
+  "Rules": [
+    {
+      "id": "se_rule_speed",
+      "text": "Vad är standardhastighetsgränsen i tätbebyggt område i Sverige om inget annat anges?",
+      "image": "temp.webp",
+      "choices": ["30 km/h", "50 km/h", "70 km/h"],
+      "correct": 1
+    },
+    {
+      "id": "se_rule_right_of_way",
+      "text": "Vem har företräde vid ett obevakat korsning?",
+      "image": "temp.webp",
+      "choices": ["Bil från vänster", "Bil från höger", "Större fordon"],
+      "correct": 1
+    },
+    {
+      "id": "se_rule_seatbelt",
+      "text": "Vem måste ha säkerhetsbälte i framsätet?",
+      "image": "temp.webp",
+      "choices": ["Endast förare", "Förare och passagerare", "Endast passagerare"],
+      "correct": 1
+    }
+  ],
+  "VehicleKnowledge": [
+    {
+      "id": "se_vehicle_emergency",
+      "text": "Vad är nödnumret i Sverige?",
+      "image": "temp.webp",
+      "choices": ["911", "112", "999"],
+      "correct": 1
+    },
+    {
+      "id": "se_vehicle_dashboard",
+      "text": "Vad indikerar bromsvarningslampan?",
+      "image": "temp.webp",
+      "choices": ["Motorproblem", "Lågt bränsle", "Problem med bromssystemet"],
+      "correct": 2
+    },
+    {
+      "id": "se_vehicle_fuel",
+      "text": "Vad visar bränslemätaren?",
+      "image": "temp.webp",
+      "choices": ["Bränslenivå", "Batterinivå", "Oljetryck"],
+      "correct": 0
+    }
+  ]
+}

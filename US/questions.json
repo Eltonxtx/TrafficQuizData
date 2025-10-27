@@ -1,0 +1,71 @@
+{
+  "Signs": [
+    {
+      "id": "us_sign_stop",
+      "text": "What does this sign mean?",
+      "image": "temp.webp",
+      "choices": ["Stop", "Yield", "No entry"],
+      "correct": 0
+    },
+    {
+      "id": "us_sign_yield",
+      "text": "What does a yield sign indicate?",
+      "image": "temp.webp",
+      "choices": ["Stop completely", "Give way to other vehicles", "Speed up"],
+      "correct": 1
+    },
+    {
+      "id": "us_sign_speed_limit",
+      "text": "What does a speed limit sign indicate?",
+      "image": "temp.webp",
+      "choices": ["Minimum speed", "Maximum speed", "Recommended speed"],
+      "correct": 1
+    }
+  ],
+  "Rules": [
+    {
+      "id": "us_rule_speed",
+      "text": "What is the default speed limit in urban areas in the US unless otherwise posted?",
+      "image": "temp.webp",
+      "choices": ["25 mph", "35 mph", "45 mph"],
+      "correct": 0
+    },
+    {
+      "id": "us_rule_right_of_way",
+      "text": "Who has the right of way at an uncontrolled intersection?",
+      "image": "temp.webp",
+      "choices": ["Car on the left", "Car on the right", "The bigger vehicle"],
+      "correct": 1
+    },
+    {
+      "id": "us_rule_seatbelt",
+      "text": "Who must wear a seatbelt in the front seat?",
+      "image": "temp.webp",
+      "choices": ["Driver only", "Driver and passengers", "Passengers only"],
+      "correct": 1
+    }
+  ],
+  "VehicleKnowledge": [
+    {
+      "id": "us_vehicle_emergency",
+      "text": "What is the emergency number in the USA?",
+      "image": "temp.webp",
+      "choices": ["911", "112", "999"],
+      "correct": 0
+    },
+    {
+      "id": "us_vehicle_dashboard",
+      "text": "What does the brake warning light indicate?",
+      "image": "temp.webp",
+      "choices": ["Engine problem", "Low fuel", "Brake system issue"],
+      "correct": 2
+    },
+    {
+      "id": "us_vehicle_fuel",
+      "text": "What does the fuel gauge show?",
+      "image": "temp.webp",
+      "choices": ["Fuel level", "Battery level", "Oil pressure"],
+      "correct": 0
+    }
+  ]
+}
